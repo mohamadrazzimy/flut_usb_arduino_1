@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Arduino Uno -->
+    <usb-device vendor-id="2341" product-id="0043" />
+
+    <!-- CH340 clones (VERY COMMON) -->
+    <usb-device vendor-id="1A86" product-id="7523" />
+
+    <!-- FTDI -->
+    <usb-device vendor-id="0403" product-id="6001" />
+</resources>

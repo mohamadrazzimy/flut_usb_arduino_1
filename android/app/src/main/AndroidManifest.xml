@@ -1,0 +1,45 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.flut_usb_arduino_1">
+
+    <!-- REQUIRED: USB Host support -->
+    <uses-feature android:name="android.hardware.usb.host" />
+
+    <!-- Optional but useful -->
+    <uses-permission android:name="android.permission.USB_PERMISSION" />
+
+    <application
+        android:label="flut_usb_arduino_1"
+        android:icon="@mipmap/ic_launcher">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+
+            <!-- REQUIRED for Flutter -->
+            <meta-data
+                android:name="flutterEmbedding"
+                android:value="2" />
+
+            <!-- REQUIRED: USB attach detection -->
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+            </intent-filter>
+
+            <!-- LINK to device_filter.xml -->
+            <meta-data
+                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
+                android:resource="@xml/device_filter" />
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+    </application>
+</manifest>

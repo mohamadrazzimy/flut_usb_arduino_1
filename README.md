@@ -1,17 +1,6 @@
 # flut_usb_arduino_1
 
-A new Flutter project.
+Connecting a mobile application directly to hardware is one of the most practical ways to explore IoT systems. In this guide, you will learn how to connect a Flutter app to an Arduino Uno R3 using a USB cable. More importantly, beyond just making it work, this article explains what is happening behind the scenes - specifically how TX, RX, and baud rate operate silently in the background.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Further reading:
+https://medium.com/@mohamad.razzi.my/connecting-flutter-to-arduino-via-usb-understanding-serial-communication-behind-the-scenes-27d84af70768
